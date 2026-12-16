@@ -1,6 +1,6 @@
 # Estudo Dirigido 2 — Algoritmo de Bellman-Ford
 
-Este documento reúne a resolução de todas as questões obrigatórias do Estudo Dirigido sobre o **Bellman-Ford**.
+Este documento reúne a resolução de todas as questões obrigatórias do Estudo Dirigido sobre o algoritmo **Bellman-Ford**.
 
 ---
 
